@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "export":"next export",
+    "export": "next export",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4.1.11",
+    "@tailwindcss/postcss": "^4.3.5",
     "autoprefixer": "^10.4.21",
     "daisyui": "^5.0.43",
     "eslint": "^9",

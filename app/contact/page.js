@@ -74,7 +74,7 @@ export default function Page() {
                   rel="noopener noreferrer"
                   className="hover:underline text-sm sm:text-base break-all"
                 >
-                  facebook.com/numidi-arts
+                  NumidiArts
                 </a>
               </li>
 
@@ -93,12 +93,12 @@ export default function Page() {
                   />
                 </svg>
                 <a
-                  href="https://instagram.com/numidi_arts"
+                  href="https://instagram.com/association.numidiarts"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:underline text-sm sm:text-base break-all"
                 >
-                  instagram.com/
+                  Association NumidiArts
                 </a>
               </li>
             </ul>
