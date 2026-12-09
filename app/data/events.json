@@ -1,10 +1,31 @@
 [
+    {
+  "title": "Projection Débat du film 'Louisa Ighil Ahriz, mes derniers mémoires'",
+  "date": "12 Décembre 2026 - 14h00",
+  "location": "Palais de la Culture Malek Haddad Constantine",
+  "description": "NumidiArts vous invite à une projection-débat autour du documentaire poignant Louisa Ighilahriz, mes derniers mémoires (réalisé par Mohamed Ouali), consacré au témoignage de la moudjahida et à la transmission de la mémoire de la guerre de Libération nationale. La séance sera suivie d’un échange ouvert animé par NumidiArts.",
+  "image": "/images/affiches/louisa.png"
+},
+  {
+  "title": "Projection Débat x DimaJazz du film 'Ray'",
+  "date": "11 Décembre 2026 - 15h00",
+  "location": "Palais de la Culture Malek Haddad Constantine",
+  "description": "NumidiArts, en collaboration avec DimaJazz, vous invite à une projection-débat autour du cultissime 'Ray' (de Taylor Hackford), consacré à une légende du jazz qu'on ne présente plus, Ray Charles. La séance sera suivie d’un échange passionnant entre cinéma et musique, animé par NumidiArts et DimaJazz.",
+  "image": "/images/affiches/ray.png"
+},
+   {
+  "title": "Projection Débat x DimaJazz du film 'Bird'",
+  "date": "10 Décembre 2026 - 13h00",
+  "location": "Palais de la Culture Malek Haddad Constantine",
+  "description": "NumidiArts, en collaboration avec DimaJazz, vous invite à une projection-débat autour du film culte Bird (de Clint Eastwood), consacré à la légende du jazz Charlie Parker. La séance sera suivie d’un échange passionnant entre cinéma et musique, animé par NumidiArts et DimaJazz.",
+  "image": "/images/affiches/nextev.png"
+},
   {
   "title": "5e édition des Journées Ciné-Cirta « Cinéma et Mémoire »",
   "date": "31 octobre - 4 novembre 2026",
   "location": "Palais de la Culture Malek Haddad Constantine, l'UP",
   "description": "Ils étaient amateurs... mais leur passion pour le cinéma était immense. Du 31 octobre au 4 novembre 2026, Constantine accueillera la cinquième édition des Journées Ciné-Cirta « Cinéma et Mémoire », placée sous le slogan « Le cinéma amateur, l’autre mémoire du cinéma algérien ». Cinq jours de projections cinématographiques, de rencontres, de témoignages, d’ateliers et de conférences pour redécouvrir des films, des visages et des parcours qui ont marqué notre mémoire cinématographique. Cinéastes et amoureux du septième art, jeunes et moins jeunes, citoyennes et citoyens de Constantine, nous vous invitons à venir nombreux participer à ce voyage passionnant entre cinéma et mémoire. Ces cinéastes ont, eux aussi, contribué à écrire l’histoire du cinéma algérien. Événement organisé par l’association culturelle NumidiArts, avec le soutien du ministère de la Culture et des Arts.",
-  "image": "/images/affiches/nextev.png"
+  "image": "/images/affiches/cinecirta.png"
 },
     {
     "title": "Rencontre Littéraire - Lectures Avec Mourad Chetti",
