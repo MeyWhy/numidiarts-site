@@ -28,7 +28,7 @@ function NextEvent() {
         </figure>
 
         <div className="card-body w-full lg:w-1/2 ">
-          <h2 className="card-title">Projection Débat x DimaJazz du film "Bird"</h2>
+          <h2 className="card-title">Projection Débat x DimaJazz du film &quot;Bird&quot;</h2>
           <p className='text-gray-500'>10 Décembre 2026 - 13h00 </p>
           <p className='text-red-700 text-sm'>Palais de la Culture Malek Haddad Constantine</p>
           <p className='text-sm'>NumidiArts, en collaboration avec DimaJazz, vous invite à une projection-débat autour du film culte Bird (de Clint Eastwood), consacré à la légende du jazz Charlie Parker. La séance sera suivie d&apos;un échange passionnant entre cinéma et musique, animé par NumidiArts et DimaJazz.</p>
