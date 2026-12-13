@@ -76,8 +76,6 @@ jobs:
       - name: Build with Next.js
         run: ${{ steps.detect-package-manager.outputs.runner }} next build
         
-      - name: Build with Next.js
-        run: ${{ steps.detect-package-manager.outputs.runner }} next build
 
       - name: Inspect deployment output
         run: |
