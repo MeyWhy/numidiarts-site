@@ -75,6 +75,29 @@ jobs:
         run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
       - name: Build with Next.js
         run: ${{ steps.detect-package-manager.outputs.runner }} next build
+        
+      - name: Build with Next.js
+        run: ${{ steps.detect-package-manager.outputs.runner }} next build
+
+      - name: Inspect deployment output
+        run: |
+          echo "=== Total output size ==="
+          du -sh ./out
+
+          echo "=== Number of files ==="
+          find ./out -type f | wc -l
+
+          echo "=== Largest files ==="
+          find ./out -type f -printf '%s %p\n' | sort -nr | head -20
+
+          echo "=== Largest JSON files ==="
+          find ./out -type f -name "*.json" -printf '%s %p\n' | sort -nr | head -20
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -91,3 +114,6 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+
+   
