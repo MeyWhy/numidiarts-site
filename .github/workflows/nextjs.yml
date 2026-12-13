@@ -91,10 +91,7 @@ jobs:
           echo "=== Largest JSON files ==="
           find ./out -type f -name "*.json" -printf '%s %p\n' | sort -nr | head -20
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./out
+
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
