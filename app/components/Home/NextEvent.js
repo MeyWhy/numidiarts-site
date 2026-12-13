@@ -28,11 +28,11 @@ function NextEvent() {
         </figure>
 
         <div className="card-body w-full lg:w-1/2 ">
-          <h2 className="card-title">Projection Débat x DimaJazz du film &quot;Bird&quot;</h2>
-          <p className='text-gray-500'>10 Décembre 2026 - 13h00 </p>
+          <h2 className="card-title">Projection Débat du film &quot;Louisa Ighil Ahriz, mes derniers mémoires&quot;</h2>
+          <p className='text-gray-500'>12 Décembre 2026 - 14h00 </p>
           <p className='text-red-700 text-sm'>Palais de la Culture Malek Haddad Constantine</p>
-          <p className='text-sm'>NumidiArts, en collaboration avec DimaJazz, vous invite à une projection-débat autour du film culte Bird (de Clint Eastwood), consacré à la légende du jazz Charlie Parker. La séance sera suivie d&apos;un échange passionnant entre cinéma et musique, animé par NumidiArts et DimaJazz.</p>
-          
+          <p className='text-sm'>NumidiArts vous invite à une projection-débat autour du documentaire poignant Louisa Ighilahriz, mes derniers mémoires (réalisé par Mohamed Ouali), consacré au témoignage de la moudjahida et à la transmission de la mémoire de la guerre de Libération nationale. La séance sera suivie d&apos;un échange ouvert animé par NumidiArts.</p>
+         
           <div className="card-actions justify-end">
             <Link href='/events' className="btn bg-white text-black hover:bg-red-300 dark:bg-white dark:text-black dark:hover:bg-red-300">&rarr;</Link>
           </div>
