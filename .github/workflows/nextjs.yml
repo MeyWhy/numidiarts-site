@@ -91,3 +91,22 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+
+      - name: Inspect deployment output
+        run: |
+          echo "=== Total output size ==="
+          du -sh ./out
+
+          echo "=== Number of files ==="
+          find ./out -type f | wc -l
+
+          echo "=== Largest files ==="
+          find ./out -type f -printf '%s %p\n' | sort -nr | head -20
+
+          echo "=== Symlinks ==="
+          find ./out -type l
+
+          echo "=== JSON file sizes ==="
+          find ./out -type f -name "*.json" -exec du -h {} + | sort -rh | head -20
+
